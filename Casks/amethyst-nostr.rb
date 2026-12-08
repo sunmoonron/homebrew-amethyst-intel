@@ -1,6 +1,6 @@
 cask "amethyst-nostr" do
-  version "1.22.0"
-  sha256 "ee967678084aceb18521994f6af7a08f5ae71c58eb927da280b2ff1fc55c6ff4"
+  version "1.22.1"
+  sha256 "d00d60e40a52c68514da27de330d1e82456168a7e961d8de7467f4bccda5408e"
 
   url "https://github.com/sunmoonron/homebrew-amethyst-intel/releases/download/v#{version}/amethyst-desktop-#{version}-macos-x64.dmg"
   name "Amethyst"
